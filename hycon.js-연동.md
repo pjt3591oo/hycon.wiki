@@ -95,6 +95,116 @@ let hycon = new Hycon('http://127.0.0.1:2442');
 '0.0'
 ```
 
+* 특정 계정에서 발생된 내역 확인
+
+최신기준으로 10개씩 출력 pagination으로 구분함.
+
+```javascript
+let Hycon = require('..')
+
+ // hycon 노드연결 객체 생성
+let hycon = new Hycon('http://127.0.0.1:2442');
+
+(async () =>{
+    try {
+        let txs1 = await hycon.getTxsOfAddress({
+            address: "HNw2nrmkXdpE8sCD26VyMvjLg5RsBRUY",
+            pagination: 1
+        })
+        console.log(txs1)
+
+    } catch (err) {
+        console.log(err)
+    }
+})()
+
+```
+
+* 결과
+
+```
+[ { hash: '4B6AQpQtwH2VxmE7QhAHHSktur1MdbFVq4AVnoYVvfK6',
+    amount: '10',
+    fee: '1',
+    from: 'HNw2nrmkXdpE8sCD26VyMvjLg5RsBRUY',
+    to: 'HbrfMgL29A36fKo8XAPhqiDdew427buM',
+    estimated: '11',
+    receiveTime: 1541127032519,
+    nonce: 448 },
+  { hash: 'FEBokhBuq8mWrGjFnJk8ktcq2V81Mb8cMbZRyQHUE9wW',
+    amount: '10',
+    fee: '1',
+    from: 'HNw2nrmkXdpE8sCD26VyMvjLg5RsBRUY',
+    to: 'HbrfMgL29A36fKo8XAPhqiDdew427buM',
+    estimated: '11',
+    receiveTime: 1541127032519,
+    nonce: 447 },
+  { hash: 'Ha9hsNQxX6KCJSeDShMQvL4gvhTdMp5uYfMnwUrFPF4g',
+    amount: '10',
+    fee: '1',
+    from: 'HNw2nrmkXdpE8sCD26VyMvjLg5RsBRUY',
+    to: 'HbrfMgL29A36fKo8XAPhqiDdew427buM',
+    estimated: '11',
+    receiveTime: 1541127016643,
+    nonce: 446 },
+  { hash: 'CXK8nJYMcNNBSMAHf2wQxSTKTmXMkewfm8NgU2ZsSRmF',
+    amount: '10',
+    fee: '1',
+    from: 'HNw2nrmkXdpE8sCD26VyMvjLg5RsBRUY',
+    to: 'HbrfMgL29A36fKo8XAPhqiDdew427buM',
+    estimated: '11',
+    receiveTime: 1541127016643,
+    nonce: 445 },
+  { hash: 'Eb3TFQG8QLCVUNJgvbbaaCm4My68x7ThAziksEYuFEmY',
+    amount: '10',
+    fee: '1',
+    from: 'HNw2nrmkXdpE8sCD26VyMvjLg5RsBRUY',
+    to: 'HbrfMgL29A36fKo8XAPhqiDdew427buM',
+    estimated: '11',
+    receiveTime: 1541126822802,
+    nonce: 444 },
+  { hash: 'Bj95GGQ3S3gXrSHm1qhJxDvLakGHTtiHnqwYkA88HWCu',
+    amount: '10',
+    fee: '1',
+    from: 'HNw2nrmkXdpE8sCD26VyMvjLg5RsBRUY',
+    to: 'HbrfMgL29A36fKo8XAPhqiDdew427buM',
+    estimated: '11',
+    receiveTime: 1541126822802,
+    nonce: 443 },
+  { hash: '8jeUyWWgiazGQN9rKC5uz7NY23oAkkzuGds1K8DeDN7E',
+    amount: '10',
+    fee: '1',
+    from: 'HNw2nrmkXdpE8sCD26VyMvjLg5RsBRUY',
+    to: 'HbrfMgL29A36fKo8XAPhqiDdew427buM',
+    estimated: '11',
+    receiveTime: 1541126742351,
+    nonce: 442 },
+  { hash: 'imCjJMfdp6T45oXyRKYgPn5nJaqTPvzVWPecKT8wkXo',
+    amount: '10',
+    fee: '1',
+    from: 'HNw2nrmkXdpE8sCD26VyMvjLg5RsBRUY',
+    to: 'HbrfMgL29A36fKo8XAPhqiDdew427buM',
+    estimated: '11',
+    receiveTime: 1541126596127,
+    nonce: 441 },
+  { hash: '8eJA1h7HHF2owZGoncS6ETPyt6TfEWxGASFx3eNRhs7r',
+    amount: '10',
+    fee: '1',
+    from: 'HNw2nrmkXdpE8sCD26VyMvjLg5RsBRUY',
+    to: 'H2WUmdzVh5z626MCX3d8Hh2iR5YUvEWF7',
+    estimated: '11',
+    receiveTime: 1541126551050,
+    nonce: 440 },
+  { hash: 'GmhTzWUqJ2hjdWtjp99kDDL5ufBPzGJtMah78Z61kD8i',
+    amount: '10',
+    fee: '1',
+    from: 'HNw2nrmkXdpE8sCD26VyMvjLg5RsBRUY',
+    to: 'Hn7ppVgrpCso61YxSV8YmJvE7u1bDVtW',
+    estimated: '11',
+    receiveTime: 1541126551050,
+    nonce: 439 } ]
+```
+
 #### transaction
 
 * transaction 발생
