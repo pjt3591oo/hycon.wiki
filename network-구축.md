@@ -167,6 +167,7 @@ cd "$SCRIPTPATH"
 
 ![](https://postfiles.pstatic.net/MjAxODExMDRfMjY2/MDAxNTQxMzMyMzMyNDk5.X6tjw1y6nXUuz9Sdwpi6mFQUBGyMWHCwbEaE2fxFNQgg.v0erNIc4hg4BTSJegAlGTUAoEZxHdq6OaF2-I7TY32Mg.PNG.pjt3591oo/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2018-11-04_%EC%98%A4%ED%9B%84_8.51.55.png?type=w773)
 
+
 block, transaction, address, peer를 확인할 수 있는 페이지를 바로 제공해줍니다. 
 
 ethereum이나 hyperledger fabric 같은 경우는 해당 기능을 사용하기 위해 따로 오픈소스를 활용해야 하는데 hycon에서는 자체적으로 제공해주기 때문에 추가적으로 시스템을 확장하는 번거로움이 없습니다.
