@@ -1,0 +1,1 @@
+# genesis block 생성 후 적용방법
